@@ -13,7 +13,7 @@ const EASE: [number, number, number, number] = [0.16, 1, 0.3, 1];
 const hasDigits = (value: string) => /\d/.test(value);
 
 /* The page's one label and animated title. On the right, the lounge as a tall doorway (an arch), with a gold sun behind it
-   and a line of handwriting. Below the lede, the three ways to reach us as a plain list: write, call, visit. */
+   and a line of handwriting. Below the lede, the ways to reach us as a plain list: write, call, visit. */
 export function ContactHero() {
   const goToVisit = () => document.getElementById("visit")?.scrollIntoView({ behavior: "smooth", block: "start" });
 
@@ -21,16 +21,18 @@ export function ContactHero() {
     <section data-header-theme="light" className="relative w-full overflow-x-clip bg-mint px-3 pb-16 pt-28 text-ink sm:px-6 sm:pb-20 sm:pt-32 lg:px-10 lg:pb-24 lg:pt-40">
       <div className="grid gap-14 px-3 sm:px-4 lg:grid-cols-12 lg:items-center lg:gap-10 lg:px-10">
         <div className="lg:col-span-7">
-          <Eyebrow>Contact</Eyebrow>
-          <motion.h1
-            {...wipeProps}
-            className="mt-5 font-display text-[clamp(42px,11.5vw,72px)] font-light leading-[0.98] tracking-normal text-ink sm:text-[clamp(56px,8.6vw,92px)] lg:text-[clamp(72px,7.2vw,124px)]"
-          >
-            <span className="block">Come and say</span>
-            <span className="block">
-              <SparkText>hello.</SparkText>
-            </span>
-          </motion.h1>
+          <h1>
+            <Eyebrow as="span">Contact our Houston studio</Eyebrow>{" "}
+            <motion.span
+              {...wipeProps}
+              className="mt-5 block font-display text-[clamp(42px,11.5vw,72px)] font-light leading-[0.98] tracking-normal text-ink sm:text-[clamp(56px,8.6vw,92px)] lg:text-[clamp(72px,7.2vw,124px)]"
+            >
+              <span className="block">Come and say</span>{" "}
+              <span className="block">
+                <SparkText>hello.</SparkText>
+              </span>
+            </motion.span>
+          </h1>
           <p className="mt-6 max-w-[30rem] font-sans text-[15px] font-light leading-relaxed text-ink-muted sm:text-[17px]">
             A question, a class or a package: write to us and the front desk will reply within one working day.
           </p>
@@ -44,18 +46,16 @@ export function ContactHero() {
                 </a>
               </dd>
             </div>
-            <div className="flex flex-col items-start gap-1.5 border-b border-ink/10 py-4 min-[420px]:flex-row min-[420px]:items-baseline min-[420px]:justify-between min-[420px]:gap-6">
-              <dt className="font-script text-[22px] leading-none text-rust">call</dt>
-              <dd className="min-w-0 text-left font-title text-[21px] leading-tight min-[420px]:text-right sm:text-[26px]">
-                {hasDigits(siteConfig.phone) ? (
+            {hasDigits(siteConfig.phone) && (
+              <div className="flex flex-col items-start gap-1.5 border-b border-ink/10 py-4 min-[420px]:flex-row min-[420px]:items-baseline min-[420px]:justify-between min-[420px]:gap-6">
+                <dt className="font-script text-[22px] leading-none text-rust">call</dt>
+                <dd className="min-w-0 text-left font-title text-[21px] leading-tight min-[420px]:text-right sm:text-[26px]">
                   <a href={`tel:${siteConfig.phone.replace(/[^\d+]/g, "")}`} className="transition-colors hover:text-rust">
                     {siteConfig.phone}
                   </a>
-                ) : (
-                  <span className="text-ink/70">{siteConfig.phone}</span>
-                )}
-              </dd>
-            </div>
+                </dd>
+              </div>
+            )}
             <div className="flex flex-col items-start gap-1.5 border-b border-ink/10 py-4 min-[420px]:flex-row min-[420px]:items-baseline min-[420px]:justify-between min-[420px]:gap-6">
               <dt className="font-script text-[22px] leading-none text-rust">visit</dt>
               <dd className="min-w-0 text-left font-title text-[21px] leading-tight min-[420px]:text-right sm:text-[26px]">
@@ -79,7 +79,7 @@ export function ContactHero() {
           />
           <div className="relative z-10 aspect-[4/5.2] overflow-hidden rounded-b-[28px] rounded-t-[999px] bg-forest">
             <motion.img
-              src={encodeURI("/assets/Sunlit Olive Green Lounge Corner.webp")}
+              src={encodeURI("/assets/sunlit-olive-green-lounge-corner.webp")}
               alt="The studio lounge: a low sofa with a woven throw, an olive tree and a warm wall lamp against green tile"
               initial={{ scale: 1.14 }}
               whileInView={{ scale: 1 }}

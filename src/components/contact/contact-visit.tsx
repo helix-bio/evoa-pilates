@@ -32,7 +32,7 @@ const firstVisit = [
     n: 1,
     title: "Arrive",
     text: "Someone greets you by name and shows you around.",
-    image: "/assets/Warmly Lit Spa Apothecary Lounge.webp",
+    image: "/assets/warmly-lit-spa-apothecary-lounge.webp",
     position: "object-[38%_50%]",
     ratio: "aspect-[4/5]",
   },
@@ -40,7 +40,7 @@ const firstVisit = [
     n: 2,
     title: "Settle",
     text: "Shoes off, a quiet place to change, a moment to breathe.",
-    image: "/assets/space-quiet-room.jpg",
+    image: "/assets/space-quiet-room.webp",
     position: "object-[45%_60%]",
     ratio: "aspect-[4/4.5]",
   },
@@ -48,7 +48,7 @@ const firstVisit = [
     n: 3,
     title: "Move",
     text: "Fifty minutes, eight people, one instructor.",
-    image: "/assets/Sunlit Minimalist Pilates Studio.webp",
+    image: "/assets/sunlit-minimalist-pilates-studio.webp",
     position: "object-[50%_55%]",
     ratio: "aspect-[4/4.5]",
   },
@@ -56,7 +56,7 @@ const firstVisit = [
     n: 4,
     title: "Recover",
     text: "A tonic at the bar, and time to land before you leave.",
-    image: "/assets/Sunlit Organic Cafe Bar.webp",
+    image: "/assets/sunlit-organic-cafe-bar.webp",
     position: "object-[42%_50%]",
     ratio: "aspect-[4/5]",
   },
@@ -71,7 +71,7 @@ function FirstVisit() {
           <figure key={step.title} className={cn("group", i % 2 === 1 && "translate-y-8 sm:translate-y-12")}>
             <div className={cn("relative overflow-hidden rounded-[22px] bg-deep-green sm:rounded-[32px]", step.ratio)}>
               <div className="absolute inset-0 transition-transform duration-[1400ms] ease-out fine:group-hover:scale-[1.05]">
-                <motion.img
+                <motion.img loading="lazy" decoding="async"
                   src={encodeURI(step.image)}
                   alt={`${step.title}: ${step.text}`}
                   initial={{ scale: 1.14 }}

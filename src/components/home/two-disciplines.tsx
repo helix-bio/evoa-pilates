@@ -78,7 +78,7 @@ export function TwoDisciplines() {
           <div className="lg:col-span-5">
             <p className="font-script text-[24px] leading-none text-rust sm:text-[28px]">Find your movement.</p>
             <p className="mt-3 max-w-md font-sans text-[14.5px] font-light leading-relaxed text-ink/70 sm:text-[15.5px]">
-              Whether grounded on the mat or elevated on the reformer, every EVOA class is designed to meet you where you are and inspire where you can go.
+              Whether grounded on the mat or elevated on the reformer, every EVOA Pilates class in Houston is designed to meet you where you are and inspire where you can go.
             </p>
           </div>
         </div>

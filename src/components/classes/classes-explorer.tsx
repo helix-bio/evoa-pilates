@@ -190,22 +190,21 @@ function ClassRow({ item, open, onToggle }: { item: StudioClass; open: boolean; 
         </button>
       </h3>
 
-      <AnimatePresence initial={false}>
-        {open && (
+      {/* always in the page and only folded away, so search and answer engines can read every class */}
           <motion.div
             id={panelId}
             role="region"
             aria-label={item.name}
-            initial={{ height: 0, opacity: 0 }}
-            animate={{ height: "auto", opacity: 1 }}
-            exit={{ height: 0, opacity: 0 }}
+            inert={!open}
+            initial={false}
+            animate={open ? { height: "auto", opacity: 1 } : { height: 0, opacity: 0 }}
             transition={{ duration: 0.55, ease: EASE }}
             className="overflow-hidden"
           >
             <div className="grid gap-8 pb-9 pt-1 md:grid-cols-12 md:gap-10 md:pb-12">
               <div className="hidden md:col-span-4 md:block lg:col-span-3">
                 <div className="relative aspect-[5/6] overflow-hidden rounded-t-full rounded-b-[18px]" style={{ backgroundColor: item.panel }}>
-                  <ClassArt kind={item.art} animate delay={0.25} className="absolute inset-0 h-full w-full" />
+                  {open && <ClassArt kind={item.art} animate delay={0.25} className="absolute inset-0 h-full w-full" />}
                 </div>
               </div>
 
@@ -245,8 +244,6 @@ function ClassRow({ item, open, onToggle }: { item: StudioClass; open: boolean; 
               </div>
             </div>
           </motion.div>
-        )}
-      </AnimatePresence>
     </li>
   );
 }
@@ -305,18 +302,20 @@ export function ClassesExplorer() {
       <section data-header-theme="light" className="relative w-full bg-mint px-3 pb-12 pt-28 text-ink sm:px-6 sm:pb-16 sm:pt-32 lg:px-10 lg:pb-20 lg:pt-40">
         <div className="grid gap-10 px-3 sm:px-4 lg:grid-cols-12 lg:items-center lg:gap-14 lg:px-10">
           <div className="lg:col-span-7">
-            <Eyebrow>Classes</Eyebrow>
-            <motion.h1
-              {...wipeProps}
-              className="mt-5 font-display text-[clamp(42px,11.5vw,72px)] font-light leading-[0.98] tracking-normal text-ink sm:text-[clamp(56px,8.6vw,92px)] lg:text-[clamp(72px,7.2vw,124px)]"
-            >
-              <span className="block">Begin where</span>
-              <span className="block">
-                <SparkText>you are.</SparkText>
-              </span>
-            </motion.h1>
+            <h1>
+              <Eyebrow as="span">Pilates classes in Houston</Eyebrow>{" "}
+              <motion.span
+                {...wipeProps}
+                className="mt-5 block font-display text-[clamp(42px,11.5vw,72px)] font-light leading-[0.98] tracking-normal text-ink sm:text-[clamp(56px,8.6vw,92px)] lg:text-[clamp(72px,7.2vw,124px)]"
+              >
+                <span className="block">Begin where</span>{" "}
+                <span className="block">
+                  <SparkText>you are.</SparkText>
+                </span>
+              </motion.span>
+            </h1>
             <p className="mt-6 max-w-[28rem] font-sans text-[15px] font-light leading-relaxed text-ink-muted sm:text-[17px]">
-              Two disciplines, one philosophy. Whether grounded on the mat or elevated on the reformer, every EVOA class is designed to meet you where you are and inspire where you can go.
+              Two disciplines, one philosophy. Whether grounded on the mat or elevated on the reformer, every EVOA Pilates class is designed to meet you where you are and inspire where you can go.
             </p>
           </div>
 

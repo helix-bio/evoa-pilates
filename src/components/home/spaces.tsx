@@ -21,7 +21,7 @@ const spaces: SpaceItem[] = [
     name: "The Reform Room",
     note: "where we move",
     description: "Eight custom reformers on natural timber frames, spring-loaded and quiet. The room where most classes happen.",
-    image: "/assets/Sunlit Pilates Studio with Wooden Reformers.webp",
+    image: "/assets/sunlit-pilates-studio-with-wooden-reformers.webp",
     position: "object-[40%_62%]",
     span: "lg:col-span-7",
   },
@@ -30,7 +30,7 @@ const spaces: SpaceItem[] = [
     name: "The Mat Vault",
     note: "where we breathe",
     description: "Acoustically isolated and free of mirrors, for floor work and mat classes, paced entirely by breath.",
-    image: "/assets/Serene Symmetrical Pilates Studio.webp",
+    image: "/assets/serene-symmetrical-pilates-studio.webp",
     position: "object-[48%_55%]",
     span: "lg:col-span-5",
   },
@@ -39,7 +39,7 @@ const spaces: SpaceItem[] = [
     name: "The Recovery Bar",
     note: "where we land",
     description: "A travertine bar for a tonic after class, with cold-pressed botanicals and a moment before you go.",
-    image: "/assets/Sunlit Organic Cafe Bar.webp",
+    image: "/assets/sunlit-organic-cafe-bar.webp",
     position: "object-[34%_50%]",
     span: "lg:col-span-5",
   },
@@ -48,7 +48,7 @@ const spaces: SpaceItem[] = [
     name: "The Quiet Room",
     note: "where we rest",
     description: "A lounge for stillness: weighted oatmeal linen, diffused warmth and no devices. Stay as long as you like.",
-    image: "/assets/Sunlit Olive Green Lounge Corner.webp",
+    image: "/assets/sunlit-olive-green-lounge-corner.webp",
     position: "object-[42%_58%]",
     span: "lg:col-span-7",
   },
@@ -65,7 +65,7 @@ function SpaceTile({ space }: { space: SpaceItem }) {
     >
       {/* Photo: settles in as it arrives, drifts closer on hover */}
       <div className="absolute inset-0 -z-20 overflow-hidden transition-transform duration-[1400ms] ease-out fine:group-hover:scale-[1.05]">
-        <motion.img
+        <motion.img loading="lazy" decoding="async"
           src={space.image}
           alt={space.name}
           initial={{ scale: 1.14 }}

@@ -5,8 +5,9 @@ export const siteConfig = {
   descriptor: "Cuerpo + Alma",
   description:
     "EVOA is a thoughtfully curated Pilates studio in Houston, Texas, rooted in the connection between body, mind and soul. Mat and reformer classes, eight to a room.",
-  email: "hello@evoapilates.com",
-  phone: "Phone number to be confirmed",
+  email: "studio@evoapilates.com",
+  /* left empty until the studio has its number: the phone lines on the site appear by themselves once it is filled in */
+  phone: "",
   /* The studio's address (given by the client). `address` is the street line and `city` the rest, so each can be shown on its
      own line; `fullAddress` is the two together, for the footer and the legal pages. */
   address: "4743 Banning",
@@ -22,11 +23,6 @@ export const siteConfig = {
     { day: "Saturday", time: "8:00am – 4:00pm" },
     { day: "Sunday", time: "9:00am – 2:00pm" },
   ],
-  social: {
-    instagram: "https://instagram.com",
-    facebook: "https://facebook.com",
-    tiktok: "https://tiktok.com",
-  },
   nav: [
     { label: "About", href: "/about" },
     { label: "Classes", href: "/classes" },

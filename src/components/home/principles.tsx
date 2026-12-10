@@ -64,8 +64,8 @@ export function Principles() {
         className="absolute -top-[12%] -bottom-[12%] inset-x-0 w-full h-[124%] pointer-events-none will-change-transform"
       >
         {/* eslint-disable-next-line @next/next/no-img-element */}
-        <img
-          src="/assets/principles-lifestyle.jpg"
+        <img loading="lazy" decoding="async"
+          src="/assets/principles-lifestyle.webp"
           alt="Principles of Pilates lifestyle"
           className="w-full h-full object-cover object-center scale-105"
         />

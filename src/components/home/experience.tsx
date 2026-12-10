@@ -45,7 +45,7 @@ const experienceItems: ExperienceItem[] = [
     subtitle: "Circadian Regulation",
     description:
       "Warm, diffused light and no harsh overheads, so your body begins to slow down the moment you step in.",
-    image: "/assets/Warm Modern Pilates Studio (1).webp",
+    image: "/assets/warm-modern-pilates-studio.webp",
     alt: "Concealed amber cove lighting and round sconces warming the sage tile wall of the EVOA studio at dusk",
     theme: {
       accentName: "Amber Glow",
@@ -71,7 +71,7 @@ const experienceItems: ExperienceItem[] = [
     subtitle: "Acoustic Stillness",
     description:
       "Natural timber, sound-dampened rooms and nothing to look at but your own movement: space for presence, breath and unhurried form.",
-    image: "/assets/Sunlit Minimalist Pilates Studio.webp",
+    image: "/assets/sunlit-minimalist-pilates-studio.webp",
     alt: "A calm EVOA studio with timber slat walls, sage tile and a row of reformers in soft daylight",
     theme: {
       accentName: "Timber Stillness",
@@ -97,7 +97,7 @@ const experienceItems: ExperienceItem[] = [
     subtitle: "Spatial Continuity",
     description:
       "Quiet pauses between the reformer, the floor and the lounge, so one part of the class settles before the next begins.",
-    image: "/assets/Serene Pilates Studio with Arched Doorway (1).webp",
+    image: "/assets/serene-pilates-studio-with-arched-doorway.webp",
     alt: "A woman walking quietly through an arched doorway between two rooms of the EVOA studio",
     theme: {
       accentName: "Mineral Mist",
@@ -123,7 +123,7 @@ const experienceItems: ExperienceItem[] = [
     subtitle: "Cellular Renewal",
     description:
       "A warm tonic, a long stretch and a weighted linen throw after class, so the work has time to land.",
-    image: "/assets/Steaming Tea in a Sunlit Wellness Studio.webp",
+    image: "/assets/steaming-tea-in-a-sunlit-wellness-studio.webp",
     alt: "Steaming tonic cups and a glass carafe on the travertine Recovery Bar with its star-tile front",
     theme: {
       accentName: "Cellular Aurora",
@@ -346,7 +346,7 @@ function ExperienceStickyCard({ item, offset = 0 }: { item: ExperienceItem; offs
       {/* Photo on top, then number + title + text */}
       <div className="relative z-10 flex w-full flex-1 flex-col gap-5 sm:gap-6">
         <div className={`group relative aspect-[16/10] w-full overflow-hidden rounded-2xl border border-ink/10 bg-cream-line/40 shadow-[0_16px_36px_rgba(35,43,27,0.09)] transition-all duration-500 hover:shadow-[0_24px_50px_rgba(35,43,27,0.18)] sm:rounded-[20px] ${item.ratio} lg:rounded-[28px]`}>
-          <motion.img
+          <motion.img loading="lazy" decoding="async"
             initial={{ scale: 1.18 }}
             whileInView={{ scale: 1 }}
             viewport={{ once: true, amount: 0.2 }}

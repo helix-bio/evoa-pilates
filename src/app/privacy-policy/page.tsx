@@ -2,12 +2,15 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import { LegalPage, type LegalSection } from "@/components/legal/legal-page";
 import { siteConfig } from "@/lib/site";
+import { JsonLd } from "@/components/seo/json-ld";
+import { pageMetadata } from "@/lib/seo";
+import { breadcrumbs } from "@/lib/structured-data";
 
-export const metadata: Metadata = {
-  title: "Privacy Policy",
-  description:
-    "How EVOA collects, uses and protects your personal information, including the health details you share so we can teach you safely.",
-};
+export const metadata: Metadata = pageMetadata({
+  title: "Privacy Policy | EVOA Pilates",
+  description: "How EVOA collects, uses and protects your personal information, including the health details you share so we can teach you safely.",
+  path: "/privacy-policy",
+});
 
 const email = siteConfig.email;
 
@@ -331,13 +334,16 @@ const sections: LegalSection[] = [
 
 export default function PrivacyPolicyPage() {
   return (
-    <LegalPage
-      title="Privacy Policy."
-      noun="this policy"
-      updated="November 6, 2026"
-      intro="What we collect, why we collect it, how we protect it, and the choices you have. We run the studio quietly and with care, and we treat your information the same way."
-      sections={sections}
-      other={{ label: "Read the Terms & Waiver", href: "/terms-of-services" }}
-    />
+    <>
+      <JsonLd data={[breadcrumbs("Privacy Policy", "/privacy-policy")]} />
+      <LegalPage
+        title="Privacy Policy."
+        noun="this policy"
+        updated="November 6, 2026"
+        intro="What we collect, why we collect it, how we protect it, and the choices you have. We run the studio quietly and with care, and we treat your information the same way."
+        sections={sections}
+        other={{ label: "Read the Terms & Waiver", href: "/terms-of-services" }}
+      />
+    </>
   );
 }

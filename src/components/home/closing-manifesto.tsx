@@ -42,8 +42,8 @@ export function ClosingManifesto() {
       {/* Cinematic parallax background */}
       <motion.div style={{ scale: imageScale, y: imageY }} className="absolute inset-0">
         {/* eslint-disable-next-line @next/next/no-img-element */}
-        <img
-          src="/assets/principles-lifestyle.jpg"
+        <img loading="lazy" decoding="async"
+          src="/assets/principles-lifestyle.webp"
           alt=""
           className="w-full h-full object-cover object-center"
         />

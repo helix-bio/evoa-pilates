@@ -87,20 +87,11 @@ export function Footer() {
                 Social Media
               </span>
               <div className="flex flex-col gap-2 sm:gap-2.5">
-                {[
-                  { label: "Instagram", href: siteConfig.social.instagram },
-                  { label: "Facebook", href: siteConfig.social.facebook },
-                  { label: "TikTok", href: siteConfig.social.tiktok },
-                ].map((social) => (
-                  <a
-                    key={social.label}
-                    href={social.href}
-                    target="_blank"
-                    rel="noopener noreferrer"
-                    className="font-sans font-light text-[13px] sm:text-[14px] text-white/60 hover:text-white transition-colors duration-200 w-fit"
-                  >
-                    {social.label}
-                  </a>
+                {/* names only until the accounts exist; then make these links and add the addresses to the structured data (sameAs) */}
+                {["Instagram", "Facebook", "TikTok"].map((label) => (
+                  <span key={label} className="font-sans font-light text-[13px] sm:text-[14px] text-white/60 w-fit">
+                    {label}
+                  </span>
                 ))}
               </div>
             </div>

@@ -162,7 +162,7 @@ export function Intro() {
                 {/* Static Ring Mask Group */}
                 <g mask="url(#pilates-quadrants-mask)">
                   <image
-                    href="/assets/pilates-quadrant-ring.jpg"
+                    href="/assets/pilates-quadrant-ring.webp"
                     x="-60"
                     y="-160"
                     width="620"

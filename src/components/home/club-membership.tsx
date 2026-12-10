@@ -243,8 +243,8 @@ export function ClubMembership() {
                   // Featured Card: Dark Fluid Silk Wave Artwork Header (Layer 1)
                   <div className="relative h-[72px] sm:h-[80px] w-full overflow-hidden bg-forest">
                     {/* eslint-disable-next-line @next/next/no-img-element */}
-                    <img
-                      src="/assets/dark-fluid-banner.jpg"
+                    <img loading="lazy" decoding="async"
+                      src="/assets/dark-fluid-banner.webp"
                       alt=""
                       className="w-full h-full object-cover object-center scale-105"
                     />

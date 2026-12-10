@@ -10,11 +10,11 @@ import { cn } from "@/lib/utils";
 // The previous white-studio stills (white-*.jpg) are still in /public/assets, just unused.
 const heroImages = [
   {
-    src: encodeURI("/assets/Sunlit Sage Pilates Studio.webp"),
+    src: encodeURI("/assets/sunlit-sage-pilates-studio.webp"),
     alt: "EVOA studio in daylight: sage tile wall with round sconces, terrazzo floor and timber reformers",
   },
   {
-    src: encodeURI("/assets/Warm Dusk Pilates Studio.webp"),
+    src: encodeURI("/assets/warm-dusk-pilates-studio.webp"),
     alt: "EVOA studio at dusk: warm sconce glow on sage tile, polished terrazzo floor and timber reformers",
   },
 ];
@@ -65,6 +65,7 @@ export function Hero() {
               key={img.src}
               src={img.src}
               alt={img.alt}
+              fetchPriority={idx === 0 ? "high" : "low"}
               className="absolute inset-0 w-full h-full object-cover object-center"
               initial={idx === 0 ? { opacity: 0, scale: 1.06 } : false}
               animate={{
@@ -106,7 +107,7 @@ export function Hero() {
           >
             <Mask show={ready} instant={instant} delay={0.12}>
               Movement with intention.
-            </Mask>
+            </Mask>{" "}
             <Mask show={ready} instant={instant} delay={0.26} className="text-peach-soft">
               Strength with soul.
             </Mask>

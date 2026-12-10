@@ -60,5 +60,5 @@ export function proxy(request: NextRequest) {
 /* Everything except the waitlist API, Next's own files, and plain asset files (images, fonts, scripts and so on). Pages, and
    odd files such as .html, do go through it. (The values here must be constants.) */
 export const config = {
-  matcher: ["/((?!api/|_next/|.*\\.(?:ico|png|jpe?g|webp|avif|svg|gif|woff2?|ttf|otf|css|js|json|txt|xml|map|mp4|webm|pdf)$).*)"],
+  matcher: ["/((?!api/|_next/|.*\\.(?:ico|png|jpe?g|webp|avif|svg|gif|woff2?|ttf|otf|css|js|json|txt|xml|webmanifest|map|mp4|webm|pdf)$).*)"],
 };

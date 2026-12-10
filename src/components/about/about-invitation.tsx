@@ -18,8 +18,8 @@ export function AboutInvitation() {
         className="relative isolate flex min-h-[540px] w-full flex-col items-center justify-center overflow-hidden rounded-[28px] bg-forest px-6 py-20 text-center text-white sm:min-h-[600px] sm:rounded-[36px] sm:px-10 lg:min-h-[680px] lg:rounded-[44px]"
       >
         <motion.div style={{ y: imageY }} className="absolute inset-x-0 -top-[8%] -z-20 h-[116%]">
-          <motion.img
-            src="/assets/space-recovery-bar.jpg"
+          <motion.img loading="lazy" decoding="async"
+            src="/assets/space-recovery-bar.webp"
             alt=""
             initial={{ scale: 1.12 }}
             whileInView={{ scale: 1 }}

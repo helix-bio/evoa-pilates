@@ -12,7 +12,7 @@ const EASE: [number, number, number, number] = [0.16, 1, 0.3, 1];
    in width and height on purpose: they form a skyline, and the tallest rises out of the sand band into the sage above it. */
 const extras = [
   {
-    image: "/assets/Sunlit Laughter on the Terrazzo Floor.webp",
+    image: "/assets/sunlit-laughter-on-the-terrazzo-floor.webp",
     position: "object-[62%_28%]",
     place: "w-[82%] sm:w-[64%] md:w-[54%] lg:col-span-5 lg:w-auto",
     ratio: "aspect-[4/5.2] lg:aspect-[4/5.4]",
@@ -22,7 +22,7 @@ const extras = [
     ],
   },
   {
-    image: "/assets/Sunlit Pilates Pose in a Green Studio.webp",
+    image: "/assets/sunlit-pilates-pose-in-a-green-studio.webp",
     position: "object-[50%_38%]",
     place: "ml-auto w-[68%] sm:w-[52%] md:w-[44%] lg:col-span-4 lg:ml-0 lg:w-auto",
     ratio: "aspect-[4/4.7]",
@@ -66,7 +66,7 @@ export function ClassesTeachers() {
               <article key={person.name} className={cn("group", extra.place)}>
                 <div className={cn("relative overflow-hidden rounded-t-[999px] rounded-b-[22px] bg-deep-green", extra.ratio)}>
                   <div className="absolute inset-0 transition-transform duration-[1400ms] ease-out fine:group-hover:scale-[1.05]">
-                    <motion.img
+                    <motion.img loading="lazy" decoding="async"
                       src={encodeURI(extra.image)}
                       alt={`${person.name}, ${person.role}`}
                       initial={{ scale: 1.12 }}

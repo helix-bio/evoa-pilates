@@ -40,16 +40,16 @@ export function AboutStory() {
             <div className="mt-12 grid grid-cols-2 gap-3 sm:mt-16 sm:gap-5">
               <div className="aspect-[4/5] overflow-hidden rounded-[22px] bg-cream-warm sm:rounded-[32px]">
                 {/* eslint-disable-next-line @next/next/no-img-element */}
-                <img
-                  src="/assets/principles-lifestyle.jpg"
+                <img loading="lazy" decoding="async"
+                  src="/assets/principles-lifestyle.webp"
                   alt="A member at the reformer, seen from behind, in soft window light"
                   className="h-full w-full object-cover object-center"
                 />
               </div>
               <div className="aspect-[4/5] translate-y-8 overflow-hidden rounded-[22px] bg-cream-warm sm:translate-y-16 sm:rounded-[32px]">
                 {/* eslint-disable-next-line @next/next/no-img-element */}
-                <img
-                  src="/assets/pilates-quadrant-ring.jpg"
+                <img loading="lazy" decoding="async"
+                  src="/assets/pilates-quadrant-ring.webp"
                   alt="Dried pampas grass in a vase against a plaster wall, a hand reaching toward it"
                   className="h-full w-full object-cover object-center"
                 />

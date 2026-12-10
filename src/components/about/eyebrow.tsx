@@ -6,14 +6,17 @@ export function Eyebrow({
   children,
   tone = "light",
   className,
+  as: Tag = "div",
 }: {
   children: React.ReactNode;
   tone?: "light" | "dark";
   className?: string;
+  /** "span" when the label sits inside a heading */
+  as?: "div" | "span";
 }) {
   const dark = tone === "dark";
   return (
-    <div
+    <Tag
       className={cn(
         "flex items-center gap-2.5 font-sans text-[11.5px] font-light uppercase tracking-[0.24em] sm:text-[12.5px]",
         dark ? "text-peach" : "text-ink-muted",
@@ -22,6 +25,6 @@ export function Eyebrow({
     >
       <span className={cn("h-px w-5", dark ? "bg-peach" : "bg-terracotta")} />
       <span>{children}</span>
-    </div>
+    </Tag>
   );
 }

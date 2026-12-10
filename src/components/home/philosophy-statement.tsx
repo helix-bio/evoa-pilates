@@ -90,8 +90,8 @@ export function PhilosophyStatement() {
           >
             <div className="relative w-full h-full rounded-lg sm:rounded-xl overflow-hidden bg-cream-warm/30">
               {/* eslint-disable-next-line @next/next/no-img-element */}
-              <img
-                src={encodeURI("/assets/Sunlit Laughter on the Terrazzo Floor.webp")}
+              <img loading="lazy" decoding="async"
+                src={encodeURI("/assets/sunlit-laughter-on-the-terrazzo-floor.webp")}
                 alt="A member laughing on the terrazzo floor of the EVOA studio, sage tile wall and warm sconce behind her"
                 className="w-full h-full object-cover object-top transition-transform duration-500 ease-out"
               />
@@ -144,8 +144,8 @@ export function PhilosophyStatement() {
           >
             <div className="relative w-full h-full rounded-lg sm:rounded-xl overflow-hidden bg-cream-warm/30">
               {/* eslint-disable-next-line @next/next/no-img-element */}
-              <img
-                src={encodeURI("/assets/Sunlit Pilates Pose in a Green Studio.webp")}
+              <img loading="lazy" decoding="async"
+                src={encodeURI("/assets/sunlit-pilates-pose-in-a-green-studio.webp")}
                 alt="A member holding a Pilates mat exercise in profile, sage tile wall and terrazzo floor"
                 className="w-full h-full object-cover object-center -scale-x-100 transition-transform duration-500 ease-out"
               />

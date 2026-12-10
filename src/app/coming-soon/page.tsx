@@ -46,7 +46,7 @@ const structuredData = {
   name: "EVOA: Evolution of Awareness",
   description: `Opening soon in Houston, Texas. ${siteConfig.description}`,
   url: siteUrl,
-  image: `${siteUrl}/assets/Serene%20Pilates%20Studio%20with%20Arched%20Doorway%20(1).webp`,
+  image: `${siteUrl}/assets/serene-pilates-studio-with-arched-doorway.webp`,
   slogan: siteConfig.tagline,
   address: {
     "@type": "PostalAddress",

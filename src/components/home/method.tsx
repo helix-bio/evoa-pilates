@@ -108,7 +108,7 @@ export function Method() {
                   {/* Roman Arch Photo Window */}
                   <div className="relative w-full aspect-[3/4.2] rounded-t-full overflow-hidden bg-ink/10 shadow-soft border border-ink/10">
                     {/* eslint-disable-next-line @next/next/no-img-element */}
-                    <img
+                    <img loading="lazy" decoding="async"
                       src={imageSrc}
                       alt={c.name}
                       className="w-full h-full object-cover object-center transition-transform duration-700 ease-[cubic-bezier(0.16,1,0.3,1)] group-hover:scale-105"

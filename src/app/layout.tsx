@@ -1,10 +1,11 @@
-import type { Metadata } from "next";
+import type { Metadata, Viewport } from "next";
 import { Bodoni_Moda, Montserrat } from "next/font/google";
 import { Header } from "@/components/layout/header";
 import { Footer } from "@/components/layout/footer";
 import { SmoothScrollProvider } from "@/components/providers/smooth-scroll";
 import { MarianaNav } from "@/components/mariana/mariana-nav";
 import { siteUrl } from "@/lib/site-url";
+import { SITE_NAME, shareImage } from "@/lib/seo";
 import "./globals.css";
 
 /* The client's Typography System: an elegant modern serif with an editorial luxury feel (a Didone, high-contrast serif) as the
@@ -39,13 +40,19 @@ const montserrat = Montserrat({
 export const metadata: Metadata = {
   // lets pages use relative addresses for their share images and canonical links (see lib/site-url.ts)
   metadataBase: new URL(siteUrl),
+  applicationName: SITE_NAME,
   title: {
-    default: "EVOA: Evolution of Awareness",
+    default: "EVOA Pilates | Mat & Reformer Pilates Studio in Houston",
     template: "%s | EVOA",
   },
   description:
-    "Movement with intention. Strength with soul. EVOA is a Pilates studio in Houston, Texas, for mat and reformer classes that connect body, mind and soul.",
+    "EVOA is a Pilates studio in Houston, Texas, for mat and reformer classes that connect body, mind and soul.",
+  // the fallback for any address without its own (the "not found" page); each page sets the full set (lib/seo.ts)
+  openGraph: { type: "website", siteName: SITE_NAME, locale: "en_US", images: [shareImage()] },
 };
+
+/* the colour of the browser's own bar on a phone: the brand sage */
+export const viewport: Viewport = { themeColor: "#b9c5b1" };
 
 export default function RootLayout({ children }: LayoutProps<"/">) {
   return (

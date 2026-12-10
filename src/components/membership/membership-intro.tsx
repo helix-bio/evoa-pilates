@@ -18,16 +18,18 @@ export function MembershipIntro() {
     <section data-header-theme="light" className="relative w-full bg-mint px-3 pb-12 pt-28 text-ink sm:px-6 sm:pb-16 sm:pt-32 lg:px-10 lg:pb-20 lg:pt-40">
       <div className="grid gap-10 px-3 sm:px-4 lg:grid-cols-12 lg:items-center lg:gap-14 lg:px-10">
         <div className="lg:col-span-7">
-          <Eyebrow>Membership</Eyebrow>
-          <motion.h1
-            {...wipeProps}
-            className="mt-5 font-display text-[clamp(42px,11.5vw,72px)] font-normal leading-[0.98] tracking-normal text-ink sm:text-[clamp(56px,8.6vw,92px)] lg:text-[clamp(72px,7.2vw,124px)]"
-          >
-            <span className="block">Find your</span>
-            <span className="block">
-              <SparkText>rhythm.</SparkText>
-            </span>
-          </motion.h1>
+          <h1>
+            <Eyebrow as="span">Pilates membership in Houston</Eyebrow>{" "}
+            <motion.span
+              {...wipeProps}
+              className="mt-5 block font-display text-[clamp(42px,11.5vw,72px)] font-normal leading-[0.98] tracking-normal text-ink sm:text-[clamp(56px,8.6vw,92px)] lg:text-[clamp(72px,7.2vw,124px)]"
+            >
+              <span className="block">Find your</span>{" "}
+              <span className="block">
+                <SparkText>rhythm.</SparkText>
+              </span>
+            </motion.span>
+          </h1>
           <p className="mt-6 max-w-[29rem] font-sans text-[15px] font-light leading-relaxed text-ink-muted sm:text-[17px]">
             Drop in, build a pack or take a monthly rhythm. Mat or reformer, one standard: eight people, one instructor, no mirrors.
           </p>

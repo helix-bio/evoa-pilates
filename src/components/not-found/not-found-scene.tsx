@@ -27,7 +27,7 @@ function PhotoDoorway() {
     >
       <div className="h-full w-full overflow-hidden rounded-t-full bg-deep-green">
         <motion.img
-          src={encodeURI("/assets/Serene Pilates Studio with Arched Doorway (1).webp")}
+          src={encodeURI("/assets/serene-pilates-studio-with-arched-doorway.webp")}
           alt=""
           initial={{ scale: 1.25 }}
           animate={{ scale: 1.02 }}

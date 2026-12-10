@@ -4,16 +4,21 @@ import { MembershipMonthly, MembershipUnlimited, MembershipPacks, MembershipValu
 import { MembershipSteps } from "@/components/membership/membership-steps";
 import { MembershipBuy } from "@/components/membership/membership-buy";
 import { MembershipFaq } from "@/components/membership/membership-faq";
+import { JsonLd } from "@/components/seo/json-ld";
+import { pageMetadata } from "@/lib/seo";
+import { breadcrumbs, faqPage } from "@/lib/structured-data";
+import { membershipFaqs } from "@/lib/faqs";
 
-export const metadata: Metadata = {
-  title: "Membership",
-  description:
-    "EVOA pricing: drop-ins from $28, class packs, monthly reformer packages and unlimited mat or mat and reformer access. Eight people, one instructor, no mirrors. Buy online.",
-};
+export const metadata: Metadata = pageMetadata({
+  title: "Pilates Class Prices & Membership in Houston | EVOA",
+  description: "Pilates prices in Houston: drop-ins from $28, class packs, monthly reformer plans and unlimited access. Compare the options and buy online.",
+  path: "/pricing",
+});
 
 export default function PricingPage() {
   return (
     <>
+      <JsonLd data={[breadcrumbs("Membership", "/pricing"), faqPage(membershipFaqs)]} />
       <MembershipIntro />
       <MembershipMonthly />
       <MembershipUnlimited />

@@ -6,6 +6,8 @@ import { siteConfig } from "@/lib/site";
 
 export const metadata: Metadata = {
   title: "My account",
+  // a log-in screen: nothing here for search results
+  robots: { index: false, follow: true },
   description:
     "Log in or create your EVOA account to book classes, see your reservations, and manage your packages and credits.",
 };

@@ -8,35 +8,35 @@ const materials = [
   {
     name: "Terrazzo",
     note: "Polished underfoot, warm in low light.",
-    image: "/assets/Warm Beige Terrazzo Stone Texture.webp",
+    image: "/assets/warm-beige-terrazzo-stone-texture.webp",
     position: "object-center",
     ratio: "aspect-[3/4]",
   },
   {
     name: "Sage tile",
     note: "Hand-set, glazed and quietly reflective.",
-    image: "/assets/Sunlit Pilates Studio with Wooden Reformers.webp",
+    image: "/assets/sunlit-pilates-studio-with-wooden-reformers.webp",
     position: "object-[50%_20%] scale-[2.7] origin-[50%_14%]",
     ratio: "aspect-[3/4.5]",
   },
   {
     name: "Travertine",
     note: "Honed stone with a soft, natural grain.",
-    image: "/assets/Serene Travertine Wellness Retreat.webp",
+    image: "/assets/serene-travertine-wellness-retreat.webp",
     position: "object-[28%_50%]",
     ratio: "aspect-[3/3.7]",
   },
   {
     name: "Timber",
     note: "Natural frames, sanded smooth by hand.",
-    image: "/assets/Luxurious Sunlit Pilates Studio.webp",
+    image: "/assets/luxurious-sunlit-pilates-studio.webp",
     position: "object-[62%_55%]",
     ratio: "aspect-[3/4.5]",
   },
   {
     name: "Linen",
     note: "Weighted, oatmeal and made to be touched.",
-    image: "/assets/space-quiet-room.jpg",
+    image: "/assets/space-quiet-room.webp",
     position: "object-[45%_60%]",
     ratio: "aspect-[3/4]",
   },
@@ -80,7 +80,7 @@ export function AboutRoom() {
                 <div className={`relative w-full overflow-hidden rounded-t-[999px] rounded-b-[16px] bg-deep-green ${item.ratio}`}>
                   <div className="absolute inset-0 transition-transform duration-[1400ms] ease-out fine:group-hover:scale-[1.06]">
                     {/* eslint-disable-next-line @next/next/no-img-element */}
-                    <img src={item.image} alt={`${item.name} in the EVOA studio`} className={`h-full w-full object-cover ${item.position}`} />
+                    <img loading="lazy" decoding="async" src={item.image} alt={`${item.name} in the EVOA studio`} className={`h-full w-full object-cover ${item.position}`} />
                   </div>
                   <div aria-hidden className="pointer-events-none absolute inset-0 rounded-[inherit] ring-1 ring-inset ring-white/15" />
                 </div>

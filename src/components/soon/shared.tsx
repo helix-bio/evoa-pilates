@@ -12,17 +12,17 @@ import { cn } from "@/lib/utils";
 
 /* All of these are already in /public/assets and used elsewhere on the site */
 export const PHOTO = {
-  doorway: encodeURI("/assets/Serene Pilates Studio with Arched Doorway (1).webp"),
+  doorway: encodeURI("/assets/serene-pilates-studio-with-arched-doorway.webp"),
   /* Landscape photographs, for full-screen use. The portrait class photos (class-mat, class-reformer) are only 1122px wide, so
      shown full-width they were stretched about twice and looked soft. The largest photo in the project is 1672px wide, so even
      these are enlarged a little on a big screen; sharper results need larger originals. */
-  mat: encodeURI("/assets/Serene Symmetrical Pilates Studio.webp"), // mats laid out on the floor
-  reformer: encodeURI("/assets/Luxurious Sunlit Pilates Studio.webp"), // a reformer in the room
+  mat: encodeURI("/assets/serene-symmetrical-pilates-studio.webp"), // mats laid out on the floor
+  reformer: encodeURI("/assets/luxurious-sunlit-pilates-studio.webp"), // a reformer in the room
   /* The same two rooms as PORTRAIT photographs, for phones and tablets held upright. A wide photograph on a tall screen shows
      only its middle strip (about a third of the picture), which on these two is bare floor and a piece of machinery: it does
      not explain itself. A portrait photograph fills a tall screen, so the person and the room are in it. (class-mat.webp is a
      reformer and class-reformer.webp is a mat exercise: the files are named the wrong way round.) */
-  matPortrait: encodeURI("/assets/Sunlit Pilates Pose in a Green Studio.webp"), // a mat exercise in the green-tiled studio
+  matPortrait: encodeURI("/assets/sunlit-pilates-pose-in-a-green-studio.webp"), // a mat exercise in the green-tiled studio
   reformerPortrait: "/assets/class-mat.webp", // reformer work with the straps
 };
 

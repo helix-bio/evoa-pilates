@@ -22,7 +22,7 @@ const spaces: SpaceItem[] = [
     specs: "Eight custom reformers · Natural timber frames · Low-friction glide",
     description:
       "Spring-loaded carriage sequencing tailored for core stabilization, joint articulation, and deep functional strength without impact.",
-    image: "/assets/Sunlit Pilates Studio with Wooden Reformers.webp",
+    image: "/assets/sunlit-pilates-studio-with-wooden-reformers.webp",
   },
   {
     id: "mat-vault",
@@ -31,7 +31,7 @@ const spaces: SpaceItem[] = [
     specs: "Acoustically isolated · Zero mirrors · Supportive dense matting",
     description:
       "Floor-bound discipline engaging the intrinsic stabilizers through unhurried classical sequences and rhythm-driven breathwork.",
-    image: "/assets/Serene Symmetrical Pilates Studio.webp",
+    image: "/assets/serene-symmetrical-pilates-studio.webp",
   },
   {
     id: "recovery-bar",
@@ -40,7 +40,7 @@ const spaces: SpaceItem[] = [
     specs: "Travertine bar · Adaptogenic infusions · Cold-pressed botanicals",
     description:
       "Post-movement apothecary bar designed to regulate cortisol, replenish vital electrolytes, and transition your nervous system into ease.",
-    image: "/assets/Sunlit Organic Cafe Bar.webp",
+    image: "/assets/sunlit-organic-cafe-bar.webp",
   },
   {
     id: "quiet-room",
@@ -49,7 +49,7 @@ const spaces: SpaceItem[] = [
     specs: "Zero digital devices · Weighted oatmeal linen · Diffused warmth",
     description:
       "A private decompression lounge engineered for uninterrupted stillness, letting your body absorb and integrate the work of the studio.",
-    image: "/assets/Sunlit Olive Green Lounge Corner.webp",
+    image: "/assets/sunlit-olive-green-lounge-corner.webp",
   },
 ];
 
@@ -201,7 +201,7 @@ export function SpacesPinned() {
                   className="absolute inset-0 w-full h-full"
                 >
                   {/* eslint-disable-next-line @next/next/no-img-element */}
-                  <img
+                  <img loading="lazy" decoding="async"
                     src={currentSpace.image}
                     alt={currentSpace.name}
                     className="w-full h-full object-cover object-center"

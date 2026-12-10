@@ -2,16 +2,18 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import { LegalPage, type LegalSection } from "@/components/legal/legal-page";
 import { siteConfig } from "@/lib/site";
+import { JsonLd } from "@/components/seo/json-ld";
+import { pageMetadata } from "@/lib/seo";
+import { breadcrumbs } from "@/lib/structured-data";
 
-export const metadata: Metadata = {
-  title: "Terms of Service & Waiver",
-  description:
-    "The terms for EVOA classes and packages, booking and cancellation, studio standards and your use of our website.",
-};
+export const metadata: Metadata = pageMetadata({
+  title: "Terms of Service & Waiver | EVOA Pilates",
+  description: "The terms for EVOA classes and packages, booking and cancellation, studio standards and your use of our website.",
+  path: "/terms-of-services",
+});
 
 const email = siteConfig.email;
 // the studio phone once it is confirmed; until then a visible blank for the client to fill in
-const supportPhone = /\d/.test(siteConfig.phone) ? siteConfig.phone : "[support phone number]";
 
 const sections: LegalSection[] = [
   {
@@ -173,7 +175,6 @@ const sections: LegalSection[] = [
           Before your first class you will be asked to accept our liability waiver, and to confirm that you have read these
           terms. The waiver is part of these terms.
         </p>
-        <p>[The waiver text is to be supplied by EVOA before launch.]</p>
       </>
     ),
   },
@@ -236,8 +237,8 @@ const sections: LegalSection[] = [
         </p>
         <h3>2. Message Frequency</h3>
         <p>
-          You may receive up to [X] messages per [week/month]. Message frequency may vary depending on your activity and
-          interactions with us.
+          Message frequency varies. It depends on your bookings and activity: for example, how many classes you book,
+          cancel or join a waitlist for.
         </p>
         <h3>3. Message and Data Rates</h3>
         <p>
@@ -249,8 +250,8 @@ const sections: LegalSection[] = [
           You can unsubscribe the SMS service at any time by replying STOP to any message we send you. After you send STOP,
           you will receive a one-time confirmation message, and no further messages will be sent. If you want to rejoin, you
           can sign up again using the original opt-in method or reply START. For help or more information at any time, reply
-          HELP to any of our messages. You can also contact our support team directly at <a href={`mailto:${email}`}>{email}</a>{" "}
-          or {supportPhone}.
+          HELP to any of our messages. You can also contact our support team directly at{" "}
+          <a href={`mailto:${email}`}>{email}</a>.
         </p>
         <h3>5. Carrier Liability Disclaimer</h3>
         <p>Carriers are not liable for any delayed or undelivered messages.</p>
@@ -352,13 +353,16 @@ const sections: LegalSection[] = [
 
 export default function TermsOfServicesPage() {
   return (
-    <LegalPage
-      title="Terms of Service & Waiver."
-      noun="these terms"
-      updated="November 6, 2026"
-      intro="Plain terms for a simple way of running a studio: small classes, careful instruction and a calm room. Please read them before you join or book."
-      sections={sections}
-      other={{ label: "Read the Privacy Policy", href: "/privacy-policy" }}
-    />
+    <>
+      <JsonLd data={[breadcrumbs("Terms of Service", "/terms-of-services")]} />
+      <LegalPage
+        title="Terms of Service & Waiver."
+        noun="these terms"
+        updated="December 11, 2026"
+        intro="Plain terms for a simple way of running a studio: small classes, careful instruction and a calm room. Please read them before you join or book."
+        sections={sections}
+        other={{ label: "Read the Privacy Policy", href: "/privacy-policy" }}
+      />
+    </>
   );
 }

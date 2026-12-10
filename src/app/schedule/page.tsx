@@ -5,16 +5,21 @@ import { MarianaPanel } from "@/components/mariana/mariana-panel";
 import { mariana } from "@/lib/mariana";
 import { siteConfig } from "@/lib/site";
 import { ScheduleFaq } from "@/components/schedule/schedule-faq";
+import { JsonLd } from "@/components/seo/json-ld";
+import { pageMetadata } from "@/lib/seo";
+import { breadcrumbs, faqPage } from "@/lib/structured-data";
+import { scheduleFaqs } from "@/lib/faqs";
 
-export const metadata: Metadata = {
-  title: "Schedule",
-  description:
-    "The weekly timetable at EVOA in Houston: mat and reformer classes, eight to a room. Choose a day, then book your place online.",
-};
+export const metadata: Metadata = pageMetadata({
+  title: "Pilates Class Schedule in Houston | EVOA",
+  description: "The weekly Pilates timetable at EVOA in Houston: mat and reformer classes, eight to a room. Choose a day and book your place online.",
+  path: "/schedule",
+});
 
 export default function SchedulePage() {
   return (
     <>
+      <JsonLd data={[breadcrumbs("Schedule", "/schedule"), faqPage(scheduleFaqs)]} />
       <ScheduleHero />
       {/* the live timetable and booking, from Mariana Tek (one integration per page) */}
       <MarianaPanel id="timetable" route={mariana.routes.schedule} label="the timetable">

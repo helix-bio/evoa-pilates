@@ -7,16 +7,20 @@ import { AboutPractitioners } from "@/components/about/about-practitioners";
 import { AboutRoom } from "@/components/about/about-room";
 import { AboutVoices } from "@/components/about/about-voices";
 import { AboutInvitation } from "@/components/about/about-invitation";
+import { JsonLd } from "@/components/seo/json-ld";
+import { pageMetadata } from "@/lib/seo";
+import { breadcrumbs } from "@/lib/structured-data";
 
-export const metadata: Metadata = {
-  title: "About",
-  description:
-    "EVOA is the art of intentional movement that connects the body and soul: a Pilates studio in Houston with mat and reformer classes, eight to a room, no mirrors.",
-};
+export const metadata: Metadata = pageMetadata({
+  title: "About Our Houston Pilates Studio | EVOA",
+  description: "EVOA is a Pilates studio in Houston rooted in body, mind and soul: mat and reformer classes, eight to a room, no mirrors.",
+  path: "/about",
+});
 
 export default function AboutPage() {
   return (
     <>
+      <JsonLd data={[breadcrumbs("About", "/about")]} />
       <AboutIntro />
       <AboutStory />
       <AboutPrinciples />

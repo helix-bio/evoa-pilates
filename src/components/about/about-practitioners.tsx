@@ -11,8 +11,8 @@ const EASE: [number, number, number, number] = [0.16, 1, 0.3, 1];
 /* Names, roles and bios come from lib/data.ts (placeholders until the real team is confirmed). The portraits are
    stand-ins from the existing library; swap `image` for the real photographs. */
 const extras = [
-  { image: "/assets/Sunlit Laughter on the Terrazzo Floor.webp", position: "object-[62%_30%]" },
-  { image: "/assets/Sunlit Pilates Pose in a Green Studio.webp", position: "object-[50%_32%]" },
+  { image: "/assets/sunlit-laughter-on-the-terrazzo-floor.webp", position: "object-[62%_30%]" },
+  { image: "/assets/sunlit-pilates-pose-in-a-green-studio.webp", position: "object-[50%_32%]" },
   { image: "/assets/class-prenatal.webp", position: "object-[50%_40%]" },
 ];
 
@@ -32,7 +32,7 @@ function Portrait({ index, lead }: { index: number; lead?: boolean }) {
       )}
     >
       <div className="absolute inset-0 -z-20 overflow-hidden transition-transform duration-[1400ms] ease-out fine:group-hover:scale-[1.04]">
-        <motion.img
+        <motion.img loading="lazy" decoding="async"
           src={encodeURI(extra.image)}
           alt={`${person.name}, ${person.role}`}
           initial={{ scale: 1.14 }}

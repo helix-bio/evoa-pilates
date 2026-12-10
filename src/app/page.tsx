@@ -1,6 +1,6 @@
+import type { Metadata } from "next";
 import { IntroProvider } from "@/components/intro/intro-context";
 import { Hero } from "@/components/home/hero";
-import { FontTheme } from "@/components/home/font-theme"; // TEMPORARY: the font-pairing chooser (see font-theme.tsx)
 import { PhilosophyStatement } from "@/components/home/philosophy-statement";
 import { Experience } from "@/components/home/experience";
 import { Spaces } from "@/components/home/spaces";
@@ -13,11 +13,21 @@ import { TwoDisciplines } from "@/components/home/two-disciplines";
 import { MembershipMonthly } from "@/components/membership/membership-plans";
 import { ClosingManifesto } from "@/components/home/closing-manifesto";
 import { Faq } from "@/components/home/faq";
+import { JsonLd } from "@/components/seo/json-ld";
+import { homeFaqs } from "@/lib/faqs";
+import { pageMetadata } from "@/lib/seo";
+import { faqPage, studio, website } from "@/lib/structured-data";
+
+export const metadata: Metadata = pageMetadata({
+  title: "EVOA Pilates | Mat & Reformer Pilates Studio in Houston",
+  description: "Mat and reformer Pilates studio at 4743 Banning, Houston. Eight people to a class, one instructor, no mirrors. See classes, prices and the schedule.",
+  path: "/",
+});
 
 export default function HomePage() {
   return (
     <IntroProvider>
-      <FontTheme />
+      <JsonLd data={[studio, website, faqPage(homeFaqs)]} />
       <div className="relative w-full">
         <Hero />
         <PhilosophyStatement />
