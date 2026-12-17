@@ -77,7 +77,7 @@ EVOA does not yet appear anywhere outside its own domain, so the off-site list i
 16. Lazy-load images below the fold, convert the heavy JPGs to WebP, give images plain descriptive filenames.
 17. Web app manifest, Apple touch icon, browser theme colour.
 18. Remove the temporary font chooser from Home.
-19. EVOA favicon and app icons, drawn from the wordmark's open A and gold dot.
+19. EVOA favicon and app icons, drawn from the EVOA PILATES logo: its "EV" letters side by side on a transparent background for the browser tab (green, cream in dark mode), the full logo on cream for the large icons.
 
 ## 4. Off-site work (needs the owner's accounts)
 

@@ -144,7 +144,7 @@ export function Header() {
               className="relative flex h-full select-none items-center rounded-full pl-5 pr-5 transition-opacity hover:opacity-80 md:pl-6 md:pr-6 xl:pl-8 xl:pr-8 2xl:pr-10"
             >
               {/* deep-green logo on light sections, cream logo on dark ones (and while the menu is open) */}
-              <span className="relative block h-[26px] aspect-[1389/482] md:h-[28px] xl:h-[32px]">
+              <span className="relative block h-[30px] aspect-[1127/358] md:h-[34px] xl:h-[38px]">
                 <BrandLogo
                   tone="light"
                   className={cn(

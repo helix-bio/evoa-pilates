@@ -47,6 +47,16 @@ export const metadata: Metadata = {
   },
   description:
     "EVOA is a Pilates studio in Houston, Texas, for mat and reformer classes that connect body, mind and soul.",
+  // the tab icon: the EVOA letters on a transparent background. The SVG swaps from green to cream when the browser is in dark
+  // mode (public/icons/icon.svg); the .ico is the fallback for browsers that ignore SVG icons. The phone home-screen icon is the
+  // full logo on cream (public/icons/apple-touch-icon.png).
+  icons: {
+    icon: [
+      { url: "/favicon.ico", sizes: "32x32" },
+      { url: "/icons/icon.svg", type: "image/svg+xml" },
+    ],
+    apple: [{ url: "/icons/apple-touch-icon.png", sizes: "180x180", type: "image/png" }],
+  },
   // the fallback for any address without its own (the "not found" page); each page sets the full set (lib/seo.ts)
   openGraph: { type: "website", siteName: SITE_NAME, locale: "en_US", images: [shareImage()] },
 };
